@@ -1,6 +1,5 @@
 # Wunderkammer.world
 ## Souvenirs for the Curious
-Collect what fascinates you, not just where you've been.
 
 Museum-shop-quality souvenirs celebrating culture, science, history and discovery. Begin with rigid, tactile, durable magnets, with optional contextual backing cards. Avoid generic tourist imagery.
 
