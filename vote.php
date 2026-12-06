@@ -2,7 +2,7 @@
 declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
-$ids=['map','ship','clock','flute','watch','arch','hall','wolf','building','catacombs','rosetta','meridian'];
+$ids=['map','ship','clock','flute','watch','arch','hall','wolf','building','catacombs','rosetta','meridian','der-spiegel'];
 try {
   $token=$_COOKIE['wk_vote'] ?? '';
   if (!is_string($token) || !preg_match('/^[a-f0-9]{64}$/D',$token)) {
