@@ -15,7 +15,7 @@ Working concept catalogue. Not cleared for production.
 | Greenwich | Prime Meridian; Harrison chronometers; Shackleton and Endurance |
 | Amsterdam | Rijksmuseum; Van Gogh Museum; Anne Frank House (suitability and rights review) |
 | Ljubljana | Divje Babe flute (interpretation as musical instrument debated) |
-| Munich | Juristische Bibliothek, spiral staircases |
+| Munich | Münchner Kindl (shield-free); Juristische Bibliothek, spiral staircases |
 | Madrid | Guernica (rights restricted) |
 | Boston | Subject TBD |
 | Nantucket | Whaleship Essex, 1820 |
