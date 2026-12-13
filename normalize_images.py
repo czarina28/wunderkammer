@@ -17,10 +17,12 @@ crops = {
     "paris-catacombs":           (17, 19, 363, 234, 15),
     "prime-meridian":            (6, 6, 375, 245, 19),
     "rosetta-stone":             (9, 13, 370, 237, 15),
+    "muenchner-kindl":           (23, 23, 357, 229, 10),
 }
 
 for name, (l, t, r, b, radius) in crops.items():
-    im = Image.open(name + ".jpg").convert("RGBA")
+    source = Path(name + ".jpg") if name != "muenchner-kindl" else Path("assets/muenchner-kindl-source.webp")
+    im = Image.open(source).convert("RGBA")
     scale = im.width / 380
 
     crop = tuple(round(v * scale) for v in (l, t, r, b))
@@ -50,7 +52,7 @@ for name, (l, t, r, b, radius) in crops.items():
 
 # Generate preview on actual website background
 
-sheet = Image.new("RGB", (1200, 900), "#f8f6f0")
+sheet = Image.new("RGB", (1200, 300 * ((len(crops) + 2) // 3)), "#f8f6f0")
 draw = ImageDraw.Draw(sheet)
 
 for i, name in enumerate(crops):
