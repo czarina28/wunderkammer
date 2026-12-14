@@ -183,7 +183,7 @@ function draw(){
  typography(placed)
 }
 const zoom=d3.zoom().scaleExtent([.7,240]).on('zoom',e=>{tr=e.transform;draw()})
-sel.call(zoom).on('dblclick.zoom',null)
+sel.call(zoom).on('wheel.zoom dblclick.zoom',null)
 function fit(view){
  mode=view
  const globe=view==='world',p=region(current)
@@ -257,7 +257,6 @@ function pauseForInteraction(e){
 for(const area of [document.querySelector('main'),$('rail')]){
  for(const event of ['pointerdown','click','focusin'])area.addEventListener(event,pauseForInteraction,true)
 }
-$('atlas').addEventListener('wheel',pauseForInteraction,{capture:true,passive:true})
 document.addEventListener('visibilitychange',schedule)
 dialog.addEventListener('close',schedule)
 reduced.addEventListener('change',()=>{if(reduced.matches)setPlaying(false)})
